@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Travel Dashboard</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>✈️ TravelBoard</h1>
+  <nav>
+    <a href="#bookings">Bookings</a>
+    <a href="#search">Search</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#" onclick="alert('Profile coming soon!')">Profile</a>
+  </nav>
+</header>
+
+<div class="layout">
+
+  <aside>
+    <div class="card">
+      <div class="card-title">📋 Quick Search</div>
+
+      <div class="form-group">
+        <label>From</label>
+        <input type="text" id="from" placeholder="Mumbai" />
+      </div>
+
+      <div class="form-group">
+        <label>To</label>
+        <input type="text" id="to" placeholder="Paris" />
+      </div>
+
+      <div class="form-group">
+        <label>Date</label>
+        <input type="date" id="tdate" />
+      </div>
+
+      <div class="form-group">
+        <label>Class</label>
+        <select id="class">
+          <option>Economy</option>
+          <option>Business</option>
+          <option>First</option>
+        </select>
+      </div>
+
+      <button onclick="searchFlight()">Search Flights</button>
+
+      <div id="output-box">Output will appear here...</div>
+    </div>
+  </aside>
+
+  <main>
+
+    <section class="stats-row">
+      <div class="stat-box">
+        <div class="num" id="trips-count">0</div>
+        <div class="label">Trips</div>
+      </div>
+      <div class="stat-box">
+        <div class="num">48K</div>
+        <div class="label">Miles</div>
+      </div>
+      <div class="stat-box">
+        <div class="num">7</div>
+        <div class="label">Countries</div>
+      </div>
+    </section>
+
+    <section id="bookings" class="card">
+      <div class="card-title">Bookings</div>
+      <table>
+        <tr>
+          <th>Flight</th>
+          <th>Route</th>
+          <th>Status</th>
+        </tr>
+        <tr>
+          <td>AI-202</td>
+          <td>BOM → CDG</td>
+          <td>Confirmed</td>
+        </tr>
+      </table>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  © 2026 Travel Dashboard Project
+</footer>
+
+<!-- External JS -->
+<script src="script.js"></script>
+</body>
+</html>
